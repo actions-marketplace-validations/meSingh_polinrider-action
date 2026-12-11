@@ -37,11 +37,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@de52596b9ced60ae70152745d03fa5c36464d329 # v1.1.1
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
 ```
 
 Use the full commit SHA of the release you want, not a tag: the one above is
-v1.1.1. The [releases page](https://github.com/meSingh/polinrider-action/releases)
+v1.1.4. The [releases page](https://github.com/meSingh/polinrider-action/releases)
 lists each one's SHA. Tags of this action never move, but a SHA is what GitHub
 itself guarantees cannot.
 
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@de52596b9ced60ae70152745d03fa5c36464d329 # v1.1.1
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
         with:
           mode: fix
 ```
@@ -185,7 +185,7 @@ Things to know:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: meSingh/polinrider-action@de52596b9ced60ae70152745d03fa5c36464d329 # v1.1.1
+      - uses: meSingh/polinrider-action@98417c240b6c2fda83ffc30a17ce725b9da6f1e7 # v1.1.4
         with:
           comment: true
           sarif-file: polinrider.sarif
@@ -225,7 +225,7 @@ shell port of the checks; this action runs the binary itself.
 
 | Runner | |
 |---|---|
-| `ubuntu-latest`, `ubuntu-24.04`, and their arm64 runners | Supported. The Linux binaries need glibc 2.39 or later, so `ubuntu-22.04` cannot start them and the step says so |
+| `ubuntu-latest`, `ubuntu-24.04`, `ubuntu-22.04` and their arm64 runners | Supported. The Linux binaries are static, so any Linux runner can start them |
 | `macos-latest` and the other macOS runners | The macOS archives, the same scripts. Supported, with less mileage than Linux so far |
 | Windows | Not yet. The step fails and says so |
 
